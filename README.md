@@ -2,4 +2,4 @@
 kilocode integration
 
 
-![Project Flowchart] ./images/flowchart_CDASH.png
+![Project Flowchart] ./flowchart_CDASH.png
